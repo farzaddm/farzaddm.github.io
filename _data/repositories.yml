@@ -1,14 +1,18 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - farzaddm
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - farzaddm/django-ecommerce-api
+  - farzaddm/Auction-Site-RBay
+  - farzaddm/apartment-manager-backend
+  - farzaddm/ticket-telegram-miniapp
+  - farzaddm/next-admin-dashboard
+  - farzaddm/LL1-DPDA-Parser
+  - farzaddm/Instalive-Explorer
+  - farzaddm/django-weblog
+  - farzaddm/Get-directory-info
+  - Doratou/Backend
+  - Doratou/frontend
+  - Doratou/Devops
