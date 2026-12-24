@@ -30,6 +30,6 @@ I am a **Computer Engineering** student at [Iran University of Science and Techn
 
 Most of my hands-on experience is with **Node.js**, **Go**, and **Python** (alongside TypeScript, React, Next.js, PostgreSQL, Redis, and Docker). I enjoy designing clean APIs, relational data models, and end-to-end applications beyond textbooks.
 
-Currently, I am building and maintaining [Fazel Mobile](https://fazelmobile.ir/), an e-commerce store where I handled the **frontend, backend, and deployment** myself. I am also collaborating on [Doratou](https://github.com/Doratou), a group-trip and shared-expense platform built with Go, TypeScript, and GitOps/Kubernetes infrastructure.
+Currently, I am building and maintaining [Fazel Mobile](https://fazelmobile.ir/), an e-commerce store where I handled the **frontend, backend, and deployment** myself. I am also collaborating on [Doratou](https://github.com/Doratou), a group-trip and shared-expense platform built with Go and TypeScript.
 
 You can explore my featured work in the [projects](/projects/) and [repositories](/repositories/) sections, or reach out via email or LinkedIn below.

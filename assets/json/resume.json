@@ -111,7 +111,7 @@
     },
     {
       "name": "Doratou (Live)",
-      "summary": "Live group outing, travel, and shared-expense platform featuring a Go Clean Architecture backend, TypeScript/React frontend, and GitOps Kubernetes infrastructure.",
+      "summary": "Live group outing, travel, and shared-expense platform featuring a Go Clean Architecture backend and TypeScript/React frontend.",
       "url": "https://dorato.fpna.ir/",
       "highlights": [
         "Live website: https://dorato.fpna.ir/",
