@@ -2,6 +2,7 @@
 layout: page
 title: Get Directory Info
 description: Web-based file manager for servers built with Node.js, EJS, and SQLite.
+img: assets/img/projects/get-directory-info.jpg
 importance: 7
 category: fun
 ---

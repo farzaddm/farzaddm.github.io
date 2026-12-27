@@ -2,6 +2,7 @@
 layout: page
 title: Covid-2030
 description: Terminal-based C++ survival game set in a post-COVID zombie apocalypse.
+img: assets/img/projects/covid-2030.jpg
 importance: 3
 category: university
 ---

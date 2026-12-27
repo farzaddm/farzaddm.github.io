@@ -2,6 +2,7 @@
 layout: page
 title: Apartment Manager Backend
 description: Modular RESTful API engine for residential complex management built with Go, Gin, GORM, PostgreSQL, and Redis.
+img: assets/img/projects/apartment-manager-backend.jpg
 importance: 4
 category: university
 ---

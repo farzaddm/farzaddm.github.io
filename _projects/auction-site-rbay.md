@@ -2,6 +2,7 @@
 layout: page
 title: Auction Site (RBay)
 description: Full-stack online auction platform built with Node.js, React, Redis, and Sequelize.
+img: assets/img/projects/auction-site-rbay.jpg
 importance: 2
 category: fun
 ---

@@ -2,6 +2,7 @@
 layout: page
 title: Django Weblog
 description: Full-featured blogging platform built with Django, authentication, comments with CAPTCHA, categories, tags, and SEO support.
+img: assets/img/projects/django-weblog.jpg
 importance: 6
 category: fun
 ---

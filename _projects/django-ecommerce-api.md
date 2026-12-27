@@ -2,6 +2,7 @@
 layout: page
 title: Django E-commerce API
 description: Real-world e-commerce backend built with Django and Django REST Framework.
+img: assets/img/projects/django-ecommerce-api.jpg
 importance: 3
 category: fun
 ---

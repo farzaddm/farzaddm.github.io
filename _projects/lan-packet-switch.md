@@ -2,6 +2,7 @@
 layout: page
 title: LAN Packet Switch
 description: VHDL LAN Switch with CRC-32 Verification.
+img: assets/img/projects/lan-packet-switch.jpg
 importance: 2
 category: university
 ---

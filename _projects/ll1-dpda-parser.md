@@ -2,6 +2,7 @@
 layout: page
 title: LL(1) & DPDA Parser
 description: Python LL(1) grammar parser, DPDA simulator, and interactive parse tree visualizer.
+img: assets/img/projects/ll1-dpda-parser.jpg
 importance: 1
 category: university
 ---

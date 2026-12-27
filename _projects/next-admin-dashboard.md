@@ -2,6 +2,7 @@
 layout: page
 title: Next.js Admin Dashboard
 description: Modern admin dashboard built with Next.js 16, Shadcn UI, and Tailwind CSS.
+img: assets/img/projects/next-admin-dashboard.jpg
 importance: 5
 category: fun
 ---

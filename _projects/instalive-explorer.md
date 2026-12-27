@@ -2,6 +2,7 @@
 layout: page
 title: InstaLive Explorer
 description: Full-stack tool for discovering and browsing Instagram Live videos via Telegram.
+img: assets/img/projects/instalive-explorer.jpg
 importance: 3
 category: work
 ---
