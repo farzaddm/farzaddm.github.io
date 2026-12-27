@@ -6,13 +6,13 @@ I am a Computer Engineering student at [Iran University of Science and Technolog
 
 ## Site Structure
 
-| Path | Description |
-| --- | --- |
-| `_config.yml` | Site configuration, metadata, and plugin settings |
-| `_pages/` | Top-level pages (`about`, `projects`, `cv`, `repositories`, `teaching`, etc.) |
-| `_projects/` | Project write-ups organized under `work`, `university`, and `fun` |
-| `_data/` | Structured data (`cv.yml`, `socials.yml`, `repositories.yml`) |
-| `assets/img/` | Profile picture and project cover images |
+| Path          | Description                                                                   |
+| ------------- | ----------------------------------------------------------------------------- |
+| `_config.yml` | Site configuration, metadata, and plugin settings                             |
+| `_pages/`     | Top-level pages (`about`, `projects`, `cv`, `repositories`, `teaching`, etc.) |
+| `_projects/`  | Project write-ups organized under `work`, `university`, and `fun`             |
+| `_data/`      | Structured data (`cv.yml`, `socials.yml`, `repositories.yml`)                 |
+| `assets/img/` | Profile picture and project cover images                                      |
 
 ## Featured Projects
 
